@@ -1,0 +1,222 @@
+.philosophy-section {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    border-bottom: 1px solid var(--line);
+  }
+  
+  .philosophy-intro {
+    max-width: 900px;
+    margin-bottom: 60px;
+  }
+  
+  .philosophy-intro h2 {
+    font-size: clamp(44px, 7.5vw, 100px);
+    line-height: 1.05;
+    font-weight: 900;
+    letter-spacing: -0.055em;
+    margin: 25px 0;
+  }
+  
+  .philosophy-intro h2 span {
+    color: var(--red);
+  }
+  
+  .philosophy-lead {
+    font-size: clamp(20px, 2.4vw, 29px);
+    font-weight: 600;
+    line-height: 1.5;
+    color: #f0efeb;
+  }
+  
+  .philosophy-description {
+    font-size: 19px;
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 800px;
+  }
+  
+  /* EDITORIAL LAYOUT */
+  
+  .philosophy-layout {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    align-items: start;
+    gap: 50px;
+  }
+  
+  /* TABLE OF CONTENTS */
+  
+  .philosophy-sidebar {
+    position: sticky;
+    top: 100px;
+    border-left: 1px solid var(--line);
+    padding-left: 20px;
+  }
+  
+  .philosophy-sidebar h4 {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0 0 24px;
+  }
+  
+  .philosophy-sidebar a {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #a5a5a3;
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 11px 0;
+    transition: color 0.2s ease;
+  }
+  
+  .philosophy-sidebar a span {
+    color: var(--red);
+    font-size: 11px;
+    font-weight: 700;
+  }
+  
+  .philosophy-sidebar a:hover {
+    color: #ffffff;
+  }
+  
+  /* CHAPTERS */
+  
+  .philosophy-chapter {
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 110px;
+  }
+  
+  .chapter-number {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+  }
+  
+  .chapter-title {
+    font-size: clamp(30px, 4.5vw, 54px);
+    line-height: 1.13;
+    letter-spacing: -0.035em;
+    color: #f0efeb;
+    margin: 0 0 14px;
+  }
+  
+  .chapter-hindi {
+    color: var(--red);
+    font-size: clamp(20px, 2.8vw, 28px);
+    font-weight: 600;
+    margin: 0 0 26px;
+  }
+  
+  .chapter-content p {
+    color: #bcbcbc;
+    font-size: 18px;
+    line-height: 1.95;
+    margin: 0 0 24px;
+  }
+  
+  .chapter-quote {
+    border-left: 4px solid var(--red);
+    background: #191416;
+    padding: 28px;
+    margin: 30px 0 0;
+    font-size: clamp(19px, 2.8vw, 28px);
+    line-height: 1.5;
+    color: #f0efeb;
+    font-weight: 700;
+    font-style: italic;
+    transition: background 0.3s ease;
+  }
+  
+  .chapter-quote:hover {
+    background: #241819;
+  }
+  
+  /* CONCLUSION */
+  
+  .philosophy-conclusion {
+    padding: 70px 0;
+    border-top: 1px solid var(--line);
+    margin-top: 30px;
+  }
+  
+  .philosophy-conclusion h2 {
+    font-size: clamp(40px, 6vw, 80px);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.05em;
+  }
+  
+  .philosophy-conclusion h2 span {
+    color: var(--red);
+  }
+  
+  .philosophy-conclusion p {
+    font-size: 21px;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 850px;
+  }
+  
+  /* RESPONSIVE DESIGN */
+  
+  @media (max-width: 900px) {
+    .philosophy-layout {
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+  
+    .philosophy-sidebar {
+      position: relative;
+      top: 0;
+      padding: 25px;
+      border: 1px solid var(--line);
+      background: #151516;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 20px;
+    }
+  
+    .philosophy-sidebar h4 {
+      grid-column: 1 / -1;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .philosophy-section {
+      padding-top: 50px;
+      padding-bottom: 40px;
+    }
+  
+    .philosophy-sidebar {
+      grid-template-columns: 1fr;
+    }
+  
+    .chapter-content p {
+      font-size: 17px;
+      line-height: 1.85;
+    }
+  
+    .chapter-quote {
+      padding: 20px;
+    }
+  
+    .philosophy-chapter {
+      padding-bottom: 30px;
+      margin-bottom: 35px;
+    }
+  
+    .philosophy-conclusion {
+      padding: 40px 0;
+    }
+  
+    .philosophy-conclusion p {
+      font-size: 18px;
+    }
+  }
