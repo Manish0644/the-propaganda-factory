@@ -576,7 +576,7 @@
   
   /* RESPONSIVE DESIGN */
   
-  @media (max-width: 850px) {
+  /* @media (max-width: 850px) {
     .hero {
       min-height: auto;
       grid-template-columns: 1fr;
@@ -590,6 +590,38 @@
   
     .poster {
       display: none;
+    }
+  
+    .stages {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  } */
+  @media (max-width: 850px) {
+    .hero {
+      min-height: auto;
+      grid-template-columns: 1fr;
+      padding-block: 64px;
+      gap: 36px;
+    }
+  
+    .hero h1 {
+      font-size: clamp(48px, 12vw, 94px);
+    }
+  
+    .poster {
+      display: flex;
+      min-height: 340px;
+      width: 100%;
+      padding: 30px;
+    }
+  
+    .poster-paper {
+      width: 70%;
+      max-width: 220px;
+    }
+  
+    .poster-paper > b {
+      font-size: 54px;
     }
   
     .stages {
