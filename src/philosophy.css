@@ -220,3 +220,15 @@
       font-size: 18px;
     }
   }
+
+.philosophy-layout {
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 50px;
+}
+
+@media (max-width: 900px) {
+  .philosophy-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}

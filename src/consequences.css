@@ -1,0 +1,236 @@
+/* CONSEQUENCES SECTION */
+
+.consequences-section {
+    padding-top: 100px;
+    padding-bottom: 80px;
+    border-bottom: 1px solid var(--line);
+  }
+  
+  .consequences-intro {
+    max-width: 1000px;
+    margin-bottom: 40px;
+  }
+  
+  .consequences-intro h2 {
+    font-size: clamp(42px, 7.5vw, 100px);
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -0.055em;
+    margin: 25px 0;
+  }
+  
+  .consequences-intro em,
+  .consequences-final em {
+    color: var(--red);
+    font-style: normal;
+  }
+  
+  .consequences-lead {
+    font-size: clamp(18px, 2.5vw, 24px);
+    line-height: 1.85;
+    color: var(--muted);
+    max-width: 900px;
+  }
+  
+  /* FEATURED QUOTE */
+  
+  .consequences-banner {
+    background: #1b1515;
+    border: 1px solid #53312f;
+    border-left: 5px solid var(--red);
+    padding: 35px;
+    margin: 40px 0;
+  }
+  
+  .consequences-banner span {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+  
+  .consequences-banner p {
+    font-size: clamp(23px, 3.5vw, 38px);
+    line-height: 1.5;
+    font-weight: 700;
+    margin: 18px 0 0;
+  }
+  
+  /* OVERVIEW CARDS */
+  
+  .consequences-overview {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 45px 0 75px;
+  }
+  
+  .consequence-link {
+    background: #171718;
+    border: 1px solid var(--line);
+    padding: 24px;
+    transition: border-color 0.25s, background 0.25s;
+  }
+  
+  .consequence-link:hover {
+    background: #231818;
+    border-color: var(--red);
+  }
+  
+  .consequence-link > span {
+    color: var(--red);
+    font-size: 28px;
+    font-weight: 900;
+  }
+  
+  .consequence-link h3 {
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 16px 0 8px;
+  }
+  
+  .consequence-link p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+  }
+  
+  /* DETAILED ARTICLES */
+  
+  .consequences-articles {
+    max-width: 920px;
+    margin: 0 auto;
+  }
+  
+  .consequence-article {
+    padding-bottom: 50px;
+    margin-bottom: 55px;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 110px;
+  }
+  
+  .consequence-number {
+    color: var(--red);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    margin-bottom: 20px;
+  }
+  
+  .consequence-article h3 {
+    font-size: clamp(30px, 4.5vw, 54px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+    margin: 0 0 15px;
+  }
+  
+  .consequence-article h4 {
+    font-size: clamp(20px, 2.8vw, 28px);
+    font-weight: 600;
+    color: var(--red);
+    margin: 0 0 28px;
+  }
+  
+  .consequence-content p {
+    font-size: 18px;
+    line-height: 1.95;
+    color: #bcbcbc;
+    margin: 0 0 24px;
+  }
+  
+  .consequence-quote {
+    background: #191416;
+    border-left: 4px solid var(--red);
+    margin: 32px 0 0;
+    padding: 28px;
+    font-size: clamp(20px, 2.8vw, 29px);
+    font-weight: 700;
+    font-style: italic;
+    line-height: 1.55;
+  }
+  
+  /* FINAL ACCOUNTABILITY SECTION */
+  
+  .consequences-final {
+    padding: 55px 0;
+  }
+  
+  .consequences-final h2 {
+    font-size: clamp(36px, 6vw, 75px);
+    font-weight: 900;
+    line-height: 1.1;
+  }
+  
+  .consequences-final > p {
+    max-width: 900px;
+    color: var(--muted);
+    font-size: 19px;
+    line-height: 1.9;
+  }
+  
+  .consequences-final blockquote {
+    border-left: 4px solid var(--red);
+    padding: 22px 28px;
+    margin: 35px 0 0;
+    font-size: clamp(24px, 3.5vw, 38px);
+    line-height: 1.5;
+    font-weight: 700;
+    background: #191416;
+  }
+  
+  /* RESPONSIVE DESIGN */
+  
+  @media (max-width: 850px) {
+    .consequences-overview {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  
+    .consequences-section {
+      padding-top: 70px;
+      padding-bottom: 50px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .consequences-section {
+      padding-top: 50px;
+      padding-bottom: 35px;
+    }
+  
+    .consequences-overview {
+      grid-template-columns: 1fr;
+      margin-bottom: 45px;
+    }
+  
+    .consequences-banner {
+      padding: 22px;
+    }
+  
+    .consequence-link {
+      padding: 20px;
+    }
+  
+    .consequence-content p {
+      font-size: 17px;
+      line-height: 1.85;
+    }
+  
+    .consequence-quote {
+      padding: 20px;
+    }
+  
+    .consequence-article {
+      padding-bottom: 30px;
+      margin-bottom: 35px;
+    }
+  
+    .consequences-final {
+      padding: 30px 0;
+    }
+  
+    .consequences-final > p {
+      font-size: 17px;
+    }
+  }

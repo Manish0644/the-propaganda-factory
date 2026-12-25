@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./style.css";
 import Philosophy from "./Philosophy.jsx";
+import Consequences from "./Consequences.jsx";
 
 const stages = [
   {
@@ -129,6 +130,7 @@ function Header() {
         <a href="#factory">The factory</a>
         <a href="#reality">Reality check</a>
         <a href="#philosophy">Philosophy</a>
+        <a href="#consequences">Consequences</a>
       </nav>
 
       <div className="reading-percentage">
@@ -421,6 +423,7 @@ function App() {
 
         <Reality />
         <Philosophy />
+        <Consequences />
 
         <section className="final shell">
           <div className="eyebrow">THE FINAL WORD</div>
@@ -435,6 +438,25 @@ function App() {
             किसी दावे को स्वीकार करने से पहले उसका स्रोत,
             संदर्भ और प्रमाण देखिए।
           </p>
+        </section>
+        <section className="shell" id="conclusion">
+          <div className="philosophy-conclusion">
+            <div className="eyebrow">THE CONCLUSION</div>
+
+            <h2>
+              Think independently.
+              <br />
+              Question responsibly.
+              <br />
+              <span>Demand evidence.</span>
+            </h2>
+
+            <p>
+              Repetition is not evidence. Popularity is not truth.
+              Confidence is not intelligence. And public opinion
+              is not a substitute for independent judgment.
+            </p>
+          </div>
         </section>
       </main>
 

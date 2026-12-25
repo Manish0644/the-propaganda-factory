@@ -241,23 +241,6 @@ function Philosophy() {
         </div>
       </div>
 
-      <div className="philosophy-conclusion">
-        <div className="eyebrow">THE CONCLUSION</div>
-
-        <h2>
-          Think independently.
-          <br />
-          Question responsibly.
-          <br />
-          <span>Demand evidence.</span>
-        </h2>
-
-        <p>
-          Repetition is not evidence. Popularity is not truth.
-          Confidence is not intelligence. And public opinion
-          is not a substitute for independent judgment.
-        </p>
-      </div>
     </section>
   );
 }
