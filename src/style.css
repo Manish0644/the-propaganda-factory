@@ -798,3 +798,214 @@
   }
 }
 
+
+/* THEME TOGGLE */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  min-height: 38px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: inherit;
+  font-size: 23px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.theme-toggle:hover:not(:disabled) {
+  background: transparent;
+  color: var(--red);
+  border-color: var(--red);
+}
+
+/* DARK THEME */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #f0efeb;
+  background: #0e0e0f;
+}
+
+/* LIGHT THEME */
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  color: #171717;
+  background: #f7f6f2;
+  --red: #c52b25;
+  --muted: #555555;
+  --line: #d5d2cd;
+}
+
+/* HEADER */
+
+[data-theme="light"] .header {
+  background: #f7f6f2f2;
+  border-bottom-color: var(--line);
+}
+
+[data-theme="light"] nav a,
+[data-theme="light"] .header nav a {
+  color: #454545;
+}
+
+[data-theme="light"] nav a:hover {
+  color: var(--red);
+}
+
+/* CARDS AND CONTAINERS */
+
+[data-theme="light"] .stage,
+[data-theme="light"] .principle,
+[data-theme="light"] .simulation,
+[data-theme="light"] .evidence-check,
+[data-theme="light"] .consequence-link {
+  background: #eeece7;
+  border-color: var(--line);
+}
+
+[data-theme="light"] .stage-index {
+  color: #aaa39b;
+}
+
+[data-theme="light"] .consequence-link:hover {
+  background: #f1dfdc;
+  border-color: var(--red);
+}
+
+/* HEADINGS */
+
+[data-theme="light"] .chapter-title,
+[data-theme="light"] .philosophy-lead,
+[data-theme="light"] .author-credit h3,
+[data-theme="light"] footer b {
+  color: #171717;
+}
+
+/* PARAGRAPHS */
+
+[data-theme="light"] .chapter-content p,
+[data-theme="light"] .consequence-content p,
+[data-theme="light"] .philosophy-sidebar a {
+  color: #454545;
+}
+
+[data-theme="light"] .philosophy-sidebar a:hover {
+  color: var(--red);
+}
+
+/* QUOTES AND HIGHLIGHTED SECTIONS */
+
+[data-theme="light"] .chapter-quote,
+[data-theme="light"] .consequence-quote,
+[data-theme="light"] .consequences-banner,
+[data-theme="light"] .consequences-final blockquote,
+[data-theme="light"] .harm blockquote,
+[data-theme="light"] .reality-lead {
+  background: #eee5e1;
+  color: #242424;
+}
+
+[data-theme="light"] .chapter-quote:hover {
+  background: #e8dbd5;
+}
+
+[data-theme="light"] .consequences-banner {
+  border-color: #ceb6b0;
+  border-left-color: var(--red);
+}
+
+/* NEWSPAPER POSTER */
+
+[data-theme="light"] .poster {
+  background: #e9e3dc;
+  border-color: #c9b8ae;
+}
+
+[data-theme="light"] .poster-caption {
+  color: #63534c;
+}
+
+/* BUTTONS */
+
+[data-theme="light"] .cta,
+[data-theme="light"] .sim-actions button {
+  color: #ffffff;
+}
+
+[data-theme="light"] .cta:hover,
+[data-theme="light"] .sim-actions button:hover:not(:disabled) {
+  background: #a8201b;
+}
+
+[data-theme="light"] .outline {
+  color: #222222;
+  background: transparent;
+  border-color: #aaaaaa;
+}
+
+[data-theme="light"] .outline:hover:not(:disabled) {
+  color: #ffffff;
+}
+
+[data-theme="light"] .ticker {
+  background: #fa423b;
+  color: #161616;
+}
+
+/* EVIDENCE CHECK */
+
+[data-theme="light"] .steps span {
+  background: #d2ccc5;
+}
+
+[data-theme="light"] .steps .active {
+  background: var(--red);
+}
+
+[data-theme="light"] .evidence-result {
+  background: #f3e1dd;
+  border-color: #d3b7b0;
+  color: #852a25;
+}
+
+[data-theme="light"] button:focus-visible,
+[data-theme="light"] a:focus-visible {
+  outline-color: #171717;
+}
+
+/* MOBILE THEME AND NAVIGATION */
+
+@media (max-width: 900px) {
+  [data-theme="light"] .philosophy-sidebar {
+    background: #eeece7;
+    border-color: var(--line);
+  }
+}
+
+@media (max-width: 600px) {
+  .header-actions {
+    grid-column: 2;
+    grid-row: 1;
+    gap: 12px;
+  }
+
+  .theme-toggle {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    font-size: 20px;
+  }
+}

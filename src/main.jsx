@@ -93,6 +93,11 @@ const checks = [
 
 function Header() {
   const [progress, setProgress] = useState(0);
+  const [theme, setTheme] = useState(() => {
+    return localStorage.getItem("pf-theme") === "light"
+      ? "light"
+      : "dark";
+  });
 
   useEffect(() => {
     const update = () => {
@@ -115,6 +120,15 @@ function Header() {
     };
   }, []);
 
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    localStorage.setItem("pf-theme", theme);
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === "dark" ? "light" : "dark"));
+  };
+
   return (
     <header className="header">
       <div
@@ -134,8 +148,25 @@ function Header() {
         <a href="#consequences">Consequences</a>
       </nav>
 
-      <div className="reading-percentage">
-        {Math.floor(progress)}% <span>READ</span>
+      <div className="header-actions">
+        <button
+          className="theme-toggle"
+          onClick={toggleTheme}
+          aria-label={
+            theme === "dark"
+              ? "Switch to light theme"
+              : "Switch to dark theme"
+          }
+          title={
+            theme === "dark" ? "Light mode" : "Dark mode"
+          }
+        >
+          {theme === "dark" ? "☀" : "☾"}
+        </button>
+
+        <div className="reading-percentage">
+          {Math.floor(progress)}% <span>READ</span>
+        </div>
       </div>
     </header>
   );
