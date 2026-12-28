@@ -461,7 +461,7 @@ function App() {
         </section>
         <div className="author-credit shell">
           <div className="eyebrow">AUTHOR</div>
-          <h3>Diwakar Kumar</h3>
+          <h3>Diwakar Kumar (NIT Rourkela)</h3>
         </div>
       </main>
 
