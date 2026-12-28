@@ -459,6 +459,10 @@ function App() {
             </p>
           </div>
         </section>
+        <div className="author-credit shell">
+          <div className="eyebrow">AUTHOR</div>
+          <h3>Diwakar Kumar</h3>
+        </div>
       </main>
 
       <footer className="shell">
