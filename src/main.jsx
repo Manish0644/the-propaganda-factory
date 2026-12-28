@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import "./style.css";
 import Philosophy from "./Philosophy.jsx";
 import Consequences from "./Consequences.jsx";
+import { Analytics } from '@vercel/analytics/react';
 
 const stages = [
   {
@@ -469,4 +470,9 @@ function App() {
   );
 }
 
-createRoot(document.getElementById("root")).render(<App />);
+createRoot(document.getElementById("root")).render(
+  <>
+    <App />
+    <Analytics />
+  </>
+);
